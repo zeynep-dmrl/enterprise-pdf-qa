@@ -91,9 +91,9 @@ Bu yapı **production-ready RAG** yaklaşımıdır.
 ├── app.py                  # Streamlit UI
 ├── rag_system.py           # RAG pipeline (PDF → FAISS → LLM)
 ├── data/
-│   ├── faiss_index/        # Diskte saklanan FAISS index
-│   ├── chunks_metadata.json
 │   └── temp_upload.pdf
+├── faiss_index/        # Diskte saklanan FAISS index
+├── chunks_metadata.json
 ├── requirements.txt
 └── README.md
 ```
